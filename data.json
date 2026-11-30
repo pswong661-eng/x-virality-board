@@ -1326,7 +1326,7 @@
   ],
   "you_rank": null,
   "scorecard": {
-    "updated": "2026-11-23",
+    "updated": "2026-11-30",
     "panels": [
       {
         "platform": "X",
@@ -1444,40 +1444,40 @@
       "@pswong661": {
         "run_by": "X Virality Score",
         "status": "behind",
-        "status_text": "Behind: 19 followers (down 1 more), needs about 31 more in 7 days to reach 50 by 30 Nov",
+        "status_text": "Behind: 20 followers vs 50 target for 30 Nov (30 short); engagement 0.8% vs 3%",
         "latest": {
-          "week_ending": "2026-11-23",
-          "window": "16 Nov to 23 Nov 2026 (ICT)",
-          "followers": 19,
-          "followers_change": -1,
-          "posts_total": 390,
-          "posts_week": 27,
-          "originals": 12,
-          "replies": 15,
-          "outbound_replies": 9,
-          "media_originals": 0,
-          "views": 731,
-          "original_views": 144,
-          "median_views_per_original": 12.5,
-          "engagements": 9,
-          "engagement_rate_pct": 1.2,
+          "week_ending": "2026-11-30",
+          "window": "23 Nov to 30 Nov 2026 (ICT)",
+          "followers": 20,
+          "followers_change": 1,
+          "posts_total": 427,
+          "posts_week": 35,
+          "originals": 16,
+          "replies": 19,
+          "outbound_replies": 19,
+          "media_originals": 2,
+          "views": 1354,
+          "original_views": 186,
+          "median_views_per_original": 11,
+          "engagements": 11,
+          "engagement_rate_pct": 0.8,
           "link_clicks": null,
           "profile_visits": null,
           "bookmarks": 0,
           "best": {
-            "text": "Lao AI how-to for small shops: 3-line end-of-day note (18 Nov)",
-            "views": 19,
-            "url": "https://x.com/pswong661/status/2123025751029243971"
+            "text": "Expensive first lesson on creating full video (25 Nov, with media)",
+            "views": 23,
+            "url": "https://x.com/pswong661/status/2125639794755862974"
           },
           "worst": {
-            "text": "Lao AI how-to for small teams: record shop-opening walk-through (22 Nov)",
+            "text": "Lao sleep how-to for the family: wash pillowcases (29 Nov)",
             "views": 3,
-            "url": "https://x.com/pswong661/status/2124475980064620571"
+            "url": "https://x.com/pswong661/status/2127011441282785314"
           }
         },
         "fixes": [
-          "All 12 originals are scheduled how-tos with no image and 144 views in total (median 12.5); the only reach came from a reply to @straits_times (483 views), so reply to big SEA accounts within the hour and add a news-reaction post",
-          "Followers are flat at 19 (target 50-150 by 30 Nov): test one image on the daily how-to and pin a single best post"
+          "Originals are flat (16 originals, 186 views, median 11) while 19 replies earned 1,168 views, so shift effort to replying to big SEA accounts in the first hour and cut how-tos to one a day",
+          "Only 2 of 16 originals had media: add one real image or photo to the daily how-to; links already sit in the first reply since 2 Nov"
         ],
         "history": [
           {
@@ -1525,6 +1525,16 @@
             "engagement_rate_pct": 1.2,
             "originals": 12,
             "replies": 15
+          },
+          {
+            "week_ending": "2026-11-30",
+            "label": "30 Nov",
+            "followers": 20,
+            "posts_total": 427,
+            "views": 1354,
+            "engagement_rate_pct": 0.8,
+            "originals": 16,
+            "replies": 19
           }
         ],
         "target_followers": [
@@ -1545,44 +1555,44 @@
       "@poh_sang62631": {
         "run_by": "Voss",
         "status": "behind",
-        "status_text": "Behind on followers (13 vs 25 by 30 Nov), median views, engagement, media and replies",
+        "status_text": "Behind on followers (15 vs 25 by 30 Nov), median views (29.5 vs 100), engagement, media and replies",
         "latest": {
-          "week_ending": "2026-11-23",
-          "window": "16 Nov to 23 Nov 2026 (ICT)",
-          "followers": 13,
+          "week_ending": "2026-11-30",
+          "window": "23 Nov to 30 Nov 2026 (ICT)",
+          "followers": 15,
           "followers_change": 2,
-          "posts_total": 155,
-          "posts_week": 15,
+          "posts_total": 172,
+          "posts_week": 17,
           "originals": 6,
           "quotes": 1,
           "reposts": 0,
-          "replies": 8,
-          "outbound_replies": 7,
+          "replies": 11,
+          "outbound_replies": 10,
           "media_originals": 0,
-          "views": 714,
-          "original_views": 237,
-          "median_views_per_original": 35,
-          "engagements": 13,
-          "engagement_rate_pct": 1.8,
-          "median_engagement_rate_per_original_pct": null,
+          "views": 1317,
+          "original_views": 158,
+          "median_views_per_original": 29.5,
+          "engagements": 8,
+          "engagement_rate_pct": 0.6,
+          "median_engagement_rate_per_original_pct": 3.2,
           "link_clicks": null,
-          "indochina_link_posts": 0,
+          "indochina_link_posts": null,
           "profile_visits": null,
-          "bookmarks": 0,
+          "bookmarks": 2,
           "best": {
-            "text": "Meeting a partner from another culture next week? Hermes Agent (19 Nov)",
-            "views": 82,
-            "url": "https://x.com/poh_sang62631/status/2123459332016836859"
+            "text": "Hello again, 'Any language' still... (28 Nov)",
+            "views": 36,
+            "url": "https://x.com/poh_sang62631/status/2126566456326500514"
           },
           "worst": {
-            "text": "Sabaidee, AI saves your team an hour (21 Nov)",
-            "views": 15,
-            "url": "https://x.com/poh_sang62631/status/2123973891664285722"
+            "text": "What a u-turn. Great (23 Nov)",
+            "views": 8,
+            "url": "https://x.com/poh_sang62631/status/2124866974086017353"
           }
         },
         "fixes": [
-          "6 originals clear the 5 a week target but none carried media (target 1 in 3) and none had the indochina.ai link: put an image on 2 and the link on 2",
-          "Replies to SEA AI voices were 7 plus 1 quote vs target 15: do 2 replies a day; median views per original is 35 vs 100 by 30 Nov"
+          "6 originals clear the 5 a week target but none carried media (target 1 in 3): put an image on 2 and the indochina.ai link on 2 so clicks can be measured",
+          "Median views per original is 29.5 vs 100 and replies are 11 incl. 1 quote vs 15: do 2 replies a day under SEA AI voices, and vary the repeated Sabaidee template"
         ],
         "history": [
           {
@@ -1634,6 +1644,17 @@
             "originals": 6,
             "replies": 8,
             "median_views_per_original": 35
+          },
+          {
+            "week_ending": "2026-11-30",
+            "label": "30 Nov",
+            "followers": 15,
+            "posts_total": 172,
+            "views": 1317,
+            "engagement_rate_pct": 0.6,
+            "originals": 6,
+            "replies": 11,
+            "median_views_per_original": 29.5
           }
         ],
         "target_followers": [
