@@ -1199,7 +1199,7 @@
   ],
   "you_rank": null,
   "scorecard": {
-    "updated": "2026-12-14",
+    "updated": "2026-12-21",
     "panels": [
       {
         "platform": "X",
@@ -1317,40 +1317,41 @@
       "@pswong661": {
         "run_by": "X Virality Score",
         "status": "behind",
-        "status_text": "Behind: 20 followers vs 50 target for 30 Nov (missed, 30 short of the floor), down 1 on the week; engagement 1.5% vs 3%",
+        "status_text": "Behind: 20 followers, flat on the week; 280 short of the 300 floor for 31 Jan; engagement 2.9% vs 3%",
         "latest": {
-          "week_ending": "2026-12-14",
-          "window": "7 Dec to 14 Dec 2026 (ICT)",
+          "week_ending": "2026-12-21",
+          "window": "14 Dec to 21 Dec 2026 (ICT)",
           "followers": 20,
-          "followers_change": -1,
-          "posts_total": 492,
-          "posts_week": 39,
-          "originals": 10,
-          "replies": 29,
-          "outbound_replies": 29,
-          "media_originals": 0,
-          "views": 264,
-          "original_views": 192,
-          "median_views_per_original": 9.5,
-          "engagements": 4,
-          "engagement_rate_pct": 1.5,
+          "followers_change": 0,
+          "posts_total": 516,
+          "posts_week": 24,
+          "originals": 9,
+          "replies": 15,
+          "outbound_replies": 15,
+          "media_originals": 1,
+          "views": 175,
+          "original_views": 140,
+          "reply_views": 35,
+          "median_views_per_original": 11,
+          "engagements": 5,
+          "engagement_rate_pct": 2.9,
           "link_clicks": null,
           "profile_visits": null,
           "bookmarks": 0,
           "best": {
-            "text": "AI agent how-to: write down how your team does the chore, step by step, before handing it to an agent (10 Dec)",
-            "views": 113,
-            "url": "https://x.com/pswong661/status/2130998443942584483"
+            "text": "Hermes Agent fan post thanking @adolandev for the repo, with media (15 Dec)",
+            "views": 52,
+            "url": "https://x.com/pswong661/status/2132812679832297595"
           },
           "worst": {
-            "text": "Lao sleep how-to: rotate the mattress every few months (13 Dec)",
-            "views": 2,
-            "url": "https://x.com/pswong661/status/2132085458998096105"
+            "text": "Profile-style intro post: running retail in Laos while testing AI agents (20 Dec)",
+            "views": 4,
+            "url": "https://x.com/pswong661/status/2134651790146891782"
           }
         },
         "fixes": [
-          "Views stayed flat at 264 (originals median 9.5) and 0 of 10 originals had media, against 5 last week: put one real screenshot or photo on at least 3 originals",
-          "The AI-agent how-to (113 views) beat the Lao sleep tips (2 to 3 views) by 30x or more, so make AI agents the daily post and cut the sleep how-tos to one a week; also move the links into the first reply so the post body stays clean"
+          "Views fell from 264 to 175 and only 1 of 9 originals had media: put a real screenshot or photo on at least 3 originals, and lean on the Hermes and AI-agent posts (the 52-view Hermes post was the week's best)",
+          "Replies reached almost nobody (35 views across 15), so keep replies few, early, and under big SEA AI accounts; followers are flat at 20, 280 short of 300 by 31 Jan"
         ],
         "history": [
           {
@@ -1428,6 +1429,16 @@
             "engagement_rate_pct": 1.5,
             "originals": 10,
             "replies": 29
+          },
+          {
+            "week_ending": "2026-12-21",
+            "label": "21 Dec",
+            "followers": 20,
+            "posts_total": 516,
+            "views": 175,
+            "engagement_rate_pct": 2.9,
+            "originals": 9,
+            "replies": 15
           }
         ],
         "target_followers": [
@@ -1448,44 +1459,45 @@
       "@poh_sang62631": {
         "run_by": "Voss",
         "status": "behind",
-        "status_text": "Behind: 21 followers vs 25 target for 30 Nov (missed), 54 short of 75 by 31 Dec; median views per original 33 vs 100; engagement 0.6% vs 2%",
+        "status_text": "Behind: 21 followers, flat on the week, 54 short of 75 by 31 Dec; median views per original 24 vs 250; engagement 2.3% meets 2%",
         "latest": {
-          "week_ending": "2026-12-14",
-          "window": "7 Dec to 14 Dec 2026 (ICT)",
+          "week_ending": "2026-12-21",
+          "window": "14 Dec to 21 Dec 2026 (ICT)",
           "followers": 21,
-          "followers_change": 5,
-          "posts_total": 262,
-          "posts_week": 66,
-          "originals": 7,
-          "quotes": 1,
-          "reposts": 0,
-          "replies": 58,
-          "outbound_replies": 58,
-          "media_originals": 1,
-          "views": 3617,
-          "original_views": 3017,
-          "median_views_per_original": 33,
-          "engagements": 21,
-          "engagement_rate_pct": 0.6,
-          "engagement_rate_excl_top_post_pct": 1,
+          "followers_change": 0,
+          "posts_total": 324,
+          "posts_week": 60,
+          "originals": 9,
+          "quotes": 2,
+          "reposts": 2,
+          "replies": 47,
+          "outbound_replies": 39,
+          "self_thread_replies": 8,
+          "media_originals": 2,
+          "views": 559,
+          "original_views": 233,
+          "median_views_per_original": 24,
+          "engagements": 13,
+          "engagement_rate_pct": 2.3,
+          "median_engagement_rate_per_original_pct": 2.2,
           "link_clicks": null,
-          "indochina_link_posts": 0,
+          "indochina_link_posts": 1,
           "profile_visits": null,
           "bookmarks": 0,
           "best": {
-            "text": "Love Hermes Agent but sometimes it's too technical... updated to Hermes v1.0.0 (9 Dec)",
-            "views": 2722,
-            "url": "https://x.com/poh_sang62631/status/2130527811677110507"
+            "text": "Initial D Fan Club pack for Hermes Desktop, with media (18 Dec)",
+            "views": 92,
+            "url": "https://x.com/poh_sang62631/status/2133755110098616595"
           },
           "worst": {
-            "text": "Lao+EN: some of the most interesting AI users in Laos this month are not in an office (9 Dec)",
-            "views": 16,
-            "url": "https://x.com/poh_sang62631/status/2130505569350103505"
+            "text": "Cheers to NousResearch and Teknium for the Hermes Desktop framework (15 Dec), tied at 5 views with the 20 Dec prompting thread",
+            "views": 5,
+            "url": "https://x.com/poh_sang62631/status/2132817019548606911"
           }
         },
         "fixes": [
-          "Replies are well over target (58 vs 15) but originals are only 7 with 1 carrying media (target 1 in 3 is 3 or more): shift some reply time into 2 more originals, each with an image or short demo",
-          "One Hermes post carried 2,722 of 3,017 original views, and the median is still 33 vs 100: repeat that short real-use agent demo format twice a week, and put the indochina.ai link on 2 originals (0 this week) so clicks can be measured"
+          "Median views per original fell to 24 against 250 by 31 Dec, and views fell from 3,617 to 559 with no breakout post: make 2 originals a week in the hands-on Hermes build style (the Initial D fan pack, 92 views, was the best) and give each an image or clip; only 2 of 9 originals had media, short of 1 in 3",
+          "Followers are flat at 21, 54 short of 75 by 31 Dec: turn the 39 outbound replies into conversations by ending more of them with a question, and keep the indochina.ai link on originals (1 this week) so clicks can be measured"
         ],
         "history": [
           {
@@ -1570,6 +1582,17 @@
             "originals": 7,
             "replies": 58,
             "median_views_per_original": 33
+          },
+          {
+            "week_ending": "2026-12-21",
+            "label": "21 Dec",
+            "followers": 21,
+            "posts_total": 324,
+            "views": 559,
+            "engagement_rate_pct": 2.3,
+            "originals": 9,
+            "replies": 47,
+            "median_views_per_original": 24
           }
         ],
         "target_followers": [
