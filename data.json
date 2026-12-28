@@ -1461,7 +1461,7 @@
     "posts_total": 356
   },
   "scorecard": {
-    "updated": "2026-12-21",
+    "updated": "2026-12-28",
     "panels": [
       {
         "platform": "X",
@@ -1579,41 +1579,41 @@
       "@pswong661": {
         "run_by": "X Virality Score",
         "status": "behind",
-        "status_text": "Behind: 20 followers, flat on the week; 280 short of the 300 floor for 31 Jan; engagement 2.9% vs 3%",
+        "status_text": "Behind: 21 followers, up 1, 279 short of the 300 floor for 31 Jan; engagement 0.4% vs 3%; only 2 originals, none with media",
         "latest": {
-          "week_ending": "2026-12-21",
-          "window": "14 Dec to 21 Dec 2026 (ICT)",
-          "followers": 20,
-          "followers_change": 0,
-          "posts_total": 516,
-          "posts_week": 24,
-          "originals": 9,
-          "replies": 15,
-          "outbound_replies": 15,
-          "media_originals": 1,
-          "views": 175,
-          "original_views": 140,
-          "reply_views": 35,
-          "median_views_per_original": 11,
-          "engagements": 5,
-          "engagement_rate_pct": 2.9,
+          "week_ending": "2026-12-28",
+          "window": "21 Dec to 28 Dec 2026 (ICT)",
+          "followers": 21,
+          "followers_change": 1,
+          "posts_total": 527,
+          "posts_week": 11,
+          "originals": 2,
+          "replies": 9,
+          "outbound_replies": 9,
+          "media_originals": 0,
+          "views": 921,
+          "original_views": 24,
+          "reply_views": 897,
+          "median_views_per_original": 12,
+          "engagements": 4,
+          "engagement_rate_pct": 0.4,
           "link_clicks": null,
           "profile_visits": null,
           "bookmarks": 0,
           "best": {
-            "text": "Hermes Agent fan post thanking @adolandev for the repo, with media (15 Dec)",
-            "views": 52,
-            "url": "https://x.com/pswong661/status/2132812679832297595"
+            "text": "Reply to @alexmichael, \"Thats so cool\" (22 Dec). Best originals tied at 12 views: pillow-flip sleep post (21 Dec) and AI-agent door clipboard post (27 Dec)",
+            "views": 883,
+            "url": "https://x.com/pswong661/status/2135260109802766699"
           },
           "worst": {
-            "text": "Profile-style intro post: running retail in Laos while testing AI agents (20 Dec)",
-            "views": 4,
-            "url": "https://x.com/pswong661/status/2134651790146891782"
+            "text": "Reply to @NikkeiAsia on PISA results and graduate unemployment (26 Dec), tied at 0 views with three other replies",
+            "views": 0,
+            "url": "https://x.com/pswong661/status/2136671632743604556"
           }
         },
         "fixes": [
-          "Views fell from 264 to 175 and only 1 of 9 originals had media: put a real screenshot or photo on at least 3 originals, and lean on the Hermes and AI-agent posts (the 52-view Hermes post was the week's best)",
-          "Replies reached almost nobody (35 views across 15), so keep replies few, early, and under big SEA AI accounts; followers are flat at 20, 280 short of 300 by 31 Jan"
+          "Only 2 originals this week, neither with media, and both got 12 views: get back to a daily original with a real screenshot or photo. Followers rose by 1 to 21, still 279 short of 300 by 31 Jan",
+          "Engagement fell to 0.4% (4 on 921 views) against 3%. One short reply to @alexmichael took 883 of the 921 views, so keep replies few and early under posts that are already climbing"
         ],
         "history": [
           {
@@ -1701,6 +1701,16 @@
             "engagement_rate_pct": 2.9,
             "originals": 9,
             "replies": 15
+          },
+          {
+            "week_ending": "2026-12-28",
+            "label": "28 Dec",
+            "followers": 21,
+            "posts_total": 527,
+            "views": 921,
+            "engagement_rate_pct": 0.4,
+            "originals": 2,
+            "replies": 9
           }
         ],
         "target_followers": [
@@ -1721,45 +1731,47 @@
       "@poh_sang62631": {
         "run_by": "Voss",
         "status": "behind",
-        "status_text": "Behind: 21 followers, flat on the week, 54 short of 75 by 31 Dec; median views per original 24 vs 250; engagement 2.3% meets 2%",
+        "status_text": "Behind: 31 followers, up 10, 44 short of 75 by 31 Dec; median views per original 26 vs 250; engagement 1.4% vs 2%. Originals 8, media 3 of 8, and 22 replies met their targets",
         "latest": {
-          "week_ending": "2026-12-21",
-          "window": "14 Dec to 21 Dec 2026 (ICT)",
-          "followers": 21,
-          "followers_change": 0,
-          "posts_total": 324,
-          "posts_week": 60,
-          "originals": 9,
+          "week_ending": "2026-12-28",
+          "window": "21 Dec to 28 Dec 2026 (ICT)",
+          "followers": 31,
+          "followers_change": 10,
+          "posts_total": 356,
+          "posts_week": 32,
+          "originals": 8,
           "quotes": 2,
-          "reposts": 2,
-          "replies": 47,
-          "outbound_replies": 39,
-          "self_thread_replies": 8,
-          "media_originals": 2,
-          "views": 559,
-          "original_views": 233,
-          "median_views_per_original": 24,
-          "engagements": 13,
-          "engagement_rate_pct": 2.3,
-          "median_engagement_rate_per_original_pct": 2.2,
+          "reposts": 0,
+          "replies": 22,
+          "outbound_replies": 22,
+          "self_thread_replies": 0,
+          "media_originals": 3,
+          "views": 1252,
+          "original_views": 383,
+          "reply_views": 800,
+          "quote_views": 69,
+          "median_views_per_original": 26,
+          "engagements": 18,
+          "engagement_rate_pct": 1.4,
+          "median_engagement_rate_per_original_pct": 0,
           "link_clicks": null,
-          "indochina_link_posts": 1,
+          "indochina_link_posts": 2,
           "profile_visits": null,
           "bookmarks": 0,
           "best": {
-            "text": "Initial D Fan Club pack for Hermes Desktop, with media (18 Dec)",
-            "views": 92,
-            "url": "https://x.com/poh_sang62631/status/2133755110098616595"
+            "text": "Reply to @NullNekoAI, \"That's the way to go dealing with bully\" (23 Dec). Best original: Zalo Southeast Asia AI adoption post (27 Dec), 168 views",
+            "views": 457,
+            "url": "https://x.com/poh_sang62631/status/2135629034780533004"
           },
           "worst": {
-            "text": "Cheers to NousResearch and Teknium for the Hermes Desktop framework (15 Dec), tied at 5 views with the 20 Dec prompting thread",
-            "views": 5,
-            "url": "https://x.com/poh_sang62631/status/2132817019548606911"
+            "text": "Reply to @witcheer thanking them for feedback on the next update (23 Dec), tied at 1 view with the reply asking witcheer to allow model switching (21 Dec). Worst original: decision-log judge post (26 Dec), 11 views",
+            "views": 1,
+            "url": "https://x.com/poh_sang62631/status/2135571955466264613"
           }
         },
         "fixes": [
-          "Median views per original fell to 24 against 250 by 31 Dec, and views fell from 3,617 to 559 with no breakout post: make 2 originals a week in the hands-on Hermes build style (the Initial D fan pack, 92 views, was the best) and give each an image or clip; only 2 of 9 originals had media, short of 1 in 3",
-          "Followers are flat at 21, 54 short of 75 by 31 Dec: turn the 39 outbound replies into conversations by ending more of them with a question, and keep the indochina.ai link on originals (1 this week) so clicks can be measured"
+          "Median views per original are 26 against 250 by 31 Dec. The Zalo Southeast Asia adoption post reached 168 views, the week's best original, so write more originals in that concrete regional-adoption style, and keep media on at least 1 in 3 (3 of 8 this week)",
+          "Followers rose by 10 to 31, but that is still 44 short of 75 by 31 Dec, and engagement is 1.4% against 2%. Two originals already carry the indochina.ai link; clicks themselves are n/a in public X data"
         ],
         "history": [
           {
@@ -1855,6 +1867,17 @@
             "originals": 9,
             "replies": 47,
             "median_views_per_original": 24
+          },
+          {
+            "week_ending": "2026-12-28",
+            "label": "28 Dec",
+            "followers": 31,
+            "posts_total": 356,
+            "views": 1252,
+            "engagement_rate_pct": 1.4,
+            "originals": 8,
+            "replies": 22,
+            "median_views_per_original": 26
           }
         ],
         "target_followers": [
